@@ -1,0 +1,30 @@
+public class Prime_fun{
+    public static Boolean isprime(int n){
+
+        if(n==2){
+            return true;
+        }
+        for(int i=2;i<=Math.sqrt(n);i++){
+            if(n%i==0){
+                return false;
+            }
+        }
+        return true;
+    }
+// primes in range
+
+    public static void PrimesInRange(int n){
+        for(int i=2;i<=n;i++){
+            if(isprime(i)){
+                System.out.print(i+" ");
+            }
+        }
+        System.out.println();
+    }
+
+
+    public static void main(String args[]) {
+
+        PrimesInRange(10);
+    }
+}
